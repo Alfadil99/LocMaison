@@ -1,0 +1,6 @@
+# The Laravel application in this repository needs a PHP server, which Netlify
+# does not run. Netlify publishes the static HTML/CSS site instead, which needs
+# no build step.
+[build]
+  command = "echo 'No build step: publishing the static site in mon-premier-site'"
+  publish = "mon-premier-site"
